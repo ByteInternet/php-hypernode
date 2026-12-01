@@ -1,4 +1,4 @@
-php-hypernode (20251218.111530) UNRELEASED; urgency=medium
+php-hypernode (20261201.090129) UNRELEASED; urgency=medium
 
   [ Rick van de Loo ]
   * update changelog for php8.0
@@ -24,8 +24,9 @@ php-hypernode (20251218.111530) UNRELEASED; urgency=medium
   * Add support for PHP 8.4
   * Add support for PHP 8.5
   * Add support for PHP 8.5
+  * Add support for PHP 8.6
 
- -- Hypernode team <hypernode@byte.nl>  Thu, 18 Dec 2025 11:15:30 +0100
+ -- Hypernode team <hypernode@byte.nl>  Tue, 01 Dec 2026 09:01:30 +0100
 
 php-hypernode (20200721.074350) UNRELEASED; urgency=medium
 
